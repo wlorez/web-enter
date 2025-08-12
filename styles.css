@@ -1,0 +1,50 @@
+body, html {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;  /* yatay ortala */
+  align-items: center;      /* dikey ortala */
+    background-color: #f5f5f5;
+  color: #000;
+  font-family: Arial, sans-serif;
+}
+
+.form {
+    background-color: #ffffff;
+    margin: 0 auto;
+    width: 400px;
+    border-radius: 20px;
+    height: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    color: #000;
+    display: flex;             /* Flex konteyner */
+    flex-direction: column;    /* Dikey sıralama */
+    justify-content: center;   /* Dikey ortalama */
+    align-items: center;       /* Yatay ortalama */
+    gap: 15px;                 /* Öğeler arası boşluk */
+}
+
+.baslik {
+    margin: 0; /* Başlığın üst ve alt boşluklarını kaldırdım */
+}
+
+.ad, .password, .giris-btn {
+    width: 80%; /* Genişlikleri ayarladım */
+}
+
+.ad, .password {
+    padding: 10px;
+    font-size: 16px;
+}
+
+.giris-btn {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+
